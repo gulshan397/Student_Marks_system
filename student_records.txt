@@ -1,0 +1,3 @@
+Name: vinit,Marks:[85, 75],Average: 80, Grade: B
+Name: rahul,Marks:[90, 65],Average: 78, Grade: C
+Name: priya,Marks:[78, 78],Average: 78, Grade: C
